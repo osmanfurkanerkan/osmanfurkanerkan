@@ -71,7 +71,7 @@ I combine theory with modern software practice to build intelligent systems. Fro
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/osmanfurkanerkan)
-[![Mail](https://img.shields.io/badge/Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osmanfurkanerkan@gmail.com)
+[![Mail](https://img.shields.io/badge/Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osmanfurknerkan@gmail.com)
 
 </div>
 
