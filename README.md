@@ -1,80 +1,19 @@
-<div align="center">
+## Osman Furkan Erkan
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=120&section=header&text=Osman%20Furkan%20Erkan&fontSize=36&fontColor=ffffff&fontAlignY=65&animation=fadeIn" width="100%"/>
+Computer Engineering student at Ege University. I work on applied AI and software systems, and I like taking a project from the first idea to something that runs.
 
-<br/>
+Previously a research intern with TÜBİTAK, and a Microsoft intern, where I built a local RAG pipeline with Phi-3.5 Mini.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=CS+Student+%40+Ege+University;T%C3%9CB%C4%B0TAK+Researcher;Microsoft+Intern;Hackathon+Runner-up)](https://git.io/typing-svg)
+### Projects
 
-</div>
+- **[KALKAN](https://github.com/osmanfurkanerkan/kalkan)**: microservices platform for radio spectrum monitoring and relay planning, running on synthetic data
+- **[GözcüYol](https://github.com/osmanfurkanerkan/gozcuyol-android)**: Android app that detects driver fatigue and distraction on the device, without internet
+- **[Hemophilia Prophylaxis](https://github.com/osmanfurkanerkan/Hemophilia-Prophylaxis-Program)**: Python tool for factor dosage and vial calculations
 
----
+### Tools
 
-### About
-
-I combine theory with modern software practice to build intelligent systems. From R&D work at TÜBİTAK to hackathon marathons, from community leadership at EBMT to my personal projects, the only thing that changes is the problem; my approach always stays the same: solving a real problem with the right technology.
-
----
-
-### Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=osmanfurkanerkan&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osmanfurkanerkan&layout=compact&theme=github_dark&hide_border=true&langs_count=6"/>
-
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=osmanfurkanerkan&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D)
-
-</div>
-
----
-
-### Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osmanfurkanerkan/osmanfurkanerkan/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/osmanfurkanerkan/osmanfurkanerkan/output/github-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/osmanfurkanerkan/osmanfurkanerkan/output/github-snake.svg"/>
-</picture>
-
-</div>
-
----
+Python, Java, C, JavaScript, scikit-learn, SQLite, Git
 
 ### Contact
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/osmanfurkanerkan)
-[![Mail](https://img.shields.io/badge/Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osmanfurknerkan@gmail.com)
-
-</div>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:0d1117&height=80&section=footer" width="100%"/>
-</div>
+[Website](https://ofe-dev.vercel.app) · [LinkedIn](https://linkedin.com/in/osmanfurkanerkan) · [Email](mailto:osmanfurknerkan@gmail.com)
